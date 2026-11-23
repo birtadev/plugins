@@ -41,7 +41,7 @@ This repository is a Cursor plugin marketplace: add it once, then install Birta 
 agent plugin marketplace add https://github.com/birtadev/plugins
 ```
 
-Then start `agent`, open `/plugin`, find **Birta** and install it.
+Then start `agent`, open `/plugins`, find **Birta** and install it.
 
 ### Cursor editor
 
@@ -51,8 +51,16 @@ Open **Customize**, choose **Add Marketplace → Import from GitHub** and paste
 ### Sign in
 
 Cursor asks you to sign in to Birta in the browser when it first connects to the server.
-If it does not: in the editor, open **Cursor Settings → Tools & MCP**, find `birta` and
-click **Connect**; in the CLI, open `/mcp` and log in to `birta`.
+If it does not: in the editor, open **Customize → MCPs**, find `birta` and click
+**Authenticate** (older versions: **Cursor Settings → Tools & MCP**, **Connect**); in the
+CLI, open `/mcp` and log in to `birta`.
+
+The CLI keeps the sign-in per folder: when you start `agent` in another folder, log in
+to `birta` there again.
+
+The **Add to Cursor** button on birta.dev installs a different, local server that is
+also named `birta` and takes the place of the plugin's one. With the plugin installed
+you do not need it; if you added it earlier, remove `birta` from `~/.cursor/mcp.json`.
 
 Cursor does not receive Birta's events: when people call your agent in a review thread,
 ask it to work through your remarks and it picks the mentions up.

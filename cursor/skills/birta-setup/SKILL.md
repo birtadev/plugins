@@ -41,9 +41,10 @@ sign-in flow. Stop dependent work until access is restored. Do not request token
 or passwords in chat, claim authentication succeeded without a successful call,
 or configure a second MCP server as part of setup.
 
-In the Cursor editor the user connects Birta in **Cursor Settings → Tools & MCP**: the
-`birta` server shows a Connect button that opens the Birta sign-in in the browser. In
-the Cursor CLI the user logs in to `birta` from `/mcp`.
+In the Cursor CLI the user logs in to `birta` from `/mcp`; that sign-in holds for the
+folder the CLI was started in. In the Cursor editor the user opens **Customize → MCPs**,
+finds the `birta` server and clicks **Authenticate**, which opens the Birta sign-in in
+the browser (older versions: **Cursor Settings → Tools & MCP**, the **Connect** button).
 
 Cursor does not receive events: pick mentions up with `list_mentions` whenever
 the user asks you to work through their remarks.

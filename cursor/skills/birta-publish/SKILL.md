@@ -70,16 +70,22 @@ connected agents when the user wants teammates to edit, rather than only review.
 
 ## Feedback and versions
 
-- **Feedback.** When the user asks to work through their remarks, start with the ones
+- **Feedback.** When the user asks to work through their remarks, do the ones
   addressed to you: `list_mentions` lists the messages where they called you by your
-  short name. For each, read its thread with `list_version_comments`, do what that
-  message asks and answer in the thread; close it only when the message asks. Read
-  every remark of a project only when they ask for all of them. When asked to apply
-  remarks, update the draft and reply or resolve threads with
-  `reply_to_thread`; publishing follows the rules above.
-  Threads keep their numbers across versions, so "do number 3" means thread 3. A
-  remark may carry an exact element change; apply it in the source, then close the
-  thread with a short report, or answer in the thread when you cannot make it.
+  short name, in threads that are still open. `list_version_comments` returns every
+  thread of the project, so read the mentioned threads there and act only on them:
+  do what each message asks in the draft, and publish by the rules above. Name the
+  other open threads in your reply and leave them as they are; when nothing mentions
+  you, say so and offer to go through the open threads. Work through every open
+  remark of a project only when the user asks for that: they say "all" or "every
+  remark", or ask to read and apply the feedback on a particular project or page.
+  A thread the user names by number is done as named, mentioned or not.
+  Finish every thread you worked on with `reply_to_thread`. When you did what it
+  asked, close it with a short report of what changed. When you could not, or you
+  need the user's answer first, reply and leave it open.
+  Threads keep their numbers across versions, so "do number 3" means thread 3 and
+  only it. A remark may carry an exact element change: that is the reviewer's exact request,
+  so apply it in the source as written.
 - **Versions.** `list_versions` shows the history; `rollback` makes an earlier
   version current again at the same address. Publishing and rollback never change
   who can open the site.
