@@ -10,21 +10,29 @@
 
 ## Why Birta
 
-Agents now make a lot of our work: sites, reports, documents, decks. That work should
-not be locked into the agent or the provider that made it. Birta keeps it in one place:
+AI agents write a lot: plans, specs, reports, research. Long text is hard to take in, and
+the same content reads better as a diagram, a document or a presentation. The result is
+a file, and files are awkward to share. Birta handles both:
 
-- **Different agents, one workspace.** Claude Code, Codex, ChatGPT, Cursor, Hermes or
-  Birta's own agent work with the same projects, files and versions. Teammates and
-  clients keep the tools they prefer.
-- **Context stays with the team.** Source material, discussions, decisions and revisions
-  stay with the work. A teammate and their agent can continue without asking the author
-  to explain it again.
-- **Shared standards for every agent.** Skills guide reports, presentations, proposals
-  and other formats, with shared rules for layout and clear writing.
+- **Agent output is hard to read.** Few people read a long markdown file in a terminal
+  or a chat carefully. With Birta the agent turns it into whatever form you take in
+  best: a diagram, a document, a deck, an interactive page, you name it.
+- **Agent-made files are awkward to share.** A `.md` or `.html` file sits on one machine
+  and travels as an attachment, so each person ends up with an outdated copy. Birta
+  hosts the file. The agent publishes it, and the link opens the current version for the
+  people the project is shared with.
+- **Feedback means going back to the console.** Explaining in a chat which paragraph you
+  mean is slow, and the agent often picks the wrong one. In Birta you leave a comment on
+  the exact spot on the page. The agent reads it over MCP, makes the change and replies
+  in the same thread, so you do not copy remarks into a terminal.
+- **Every version is kept.** Agents break things. Birta keeps every published version
+  without any setup. You can compare two versions or roll back to an earlier one.
+- **Works with any agent.** Birta artifacts are not tied to the agent or the provider
+  that made them. Teammates can each use a different one on the same documents and
+  comment threads, and several agents can work on one document.
 
-[Birta](https://birta.dev) is a shared workspace for teams working with different AI
-agents. Documents, feedback and the context behind them stay together, so anyone on the
-team can pick up the work with their agent of choice.
+[Birta](https://birta.dev) hosts shareable pages for AI agent output, with comments and
+version history. It works with any agent, with no provider lock-in.
 
 Birta connects to your agent through its MCP server (`https://birta.dev/mcp`) and adds
 the skills below. You sign in to Birta in the browser; nothing here holds keys or tokens.
