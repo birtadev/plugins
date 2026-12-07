@@ -29,8 +29,7 @@ tools are missing or answer with an authentication error, follow the
   registrar; pass them on exactly, then call `verify_domain`. One domain per project.
 - **Visitors.** `stats` reports visitor totals for a week, month or quarter.
 - **Birta mark.** `set_site_mark` shows or hides the small "made with Birta" mark;
-  hiding it requires a paid plan, and the answer names the plan when it is not
-  allowed.
+  the setting is per project.
 
 Publishing a form or any other change to the site goes through the
 `birta-publish` skill: edit the draft, then `publish_version`.

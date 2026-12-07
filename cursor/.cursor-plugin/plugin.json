@@ -1,7 +1,7 @@
 {
   "name": "birta",
   "displayName": "Birta",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A shared workspace for teams working with different AI agents. Documents and the context behind them stay together, so anyone can pick up the work with their own agent.",
   "author": {
     "name": "SP Krou Tech"

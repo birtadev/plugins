@@ -99,7 +99,7 @@ Check the result with `list_files`, or open the draft's preview.
 | `busy` | Another send to this address is still being received. Wait for its answer instead of sending again. |
 | `failed` | The send didn't arrive in time, broke off, or storing failed. Nothing was written and the address is still valid: send again to it. |
 | `too_many` | More files than one package may hold. Split into several sends, each to a new address. |
-| `plan_limit` | Bigger than the space the owner's plan gives one project. Send less at once, or tell the owner what the answer says about plans. |
+| `limit` | Bigger than the space one version may take. Send less at once, or tell the owner what the answer says about the limit. |
 | `no_such_project`, `role_too_low`, `account_banned`, `project_blocked`, `external_build` | The same refusal a file edit gets. Tell the owner the answer's text. |
 
 An address that was never issued, or a mistyped one, answers 404 with no fields.
