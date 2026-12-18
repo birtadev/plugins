@@ -52,8 +52,13 @@ version history. It works with any agent, with no provider lock-in.
 
 Birta connects to your agent through its MCP server (`https://birta.dev/mcp`) and adds
 the skills below. You sign in to Birta in the browser; nothing here holds keys or tokens.
-Every tool call goes to `birta.dev` and acts on the Birta projects you can access:
-files, versions, comments, publishing, sharing, lead forms and domains.
+Every tool call goes to `birta.dev` and acts only on the Birta projects you can access.
+Besides reading and editing project files and reading the submissions of your lead
+forms, the tools can publish a version at the project's address or roll back to an
+earlier one; delete files, versions and lead forms; invite people by email, change their
+role or remove their access; change who can open a project and set its password; reply
+in comment threads, and the project's people get those replies by email; and connect or
+disconnect your own domain. None of them makes payments.
 
 ## Install
 
