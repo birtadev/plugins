@@ -11,7 +11,7 @@ video, archives offered for download. There are two ways to put one into a draft
 
 ## Choose the way
 
-1. **You can make HTTP requests** (a terminal, `curl`, a script with network access):
+1. **You can make HTTP requests** (a terminal or a script with network access):
    ask for an upload address and send the files to it. This is the default — it is
    fast, exact and costs no tokens for the file's bytes.
 2. **You can't** (a chat without network, a sandbox with no way out): write the file
@@ -39,22 +39,13 @@ open it, and don't print it into files, pages or commits.
 
 Send either the files themselves or one zip archive.
 
-**Files** — one form part per file; the part's file name is the file's path in the
-draft. Best for one to a few files:
+**Files** — a `multipart/form-data` POST to the address with one part named `file`
+per file; each part's file name is the file's path in the draft. Best for one to a few
+files.
 
-```bash
-curl -sS -X POST "$UPLOAD_URL" \
-  -F "file=@<local file>;filename=<path in the draft>" \
-  -F "file=@<another local file>;filename=<its path in the draft>"
-```
-
-**A zip** — paths inside the archive are paths in the draft; the archive's root is
-the draft's root. Best for many files gathered with one command:
-
-```bash
-(cd site && zip -r -X ../upload.zip images fonts)
-curl -sS -X POST "$UPLOAD_URL" -H "content-type: application/zip" --data-binary @upload.zip
-```
+**A zip** — a POST whose body is one zip archive, with the content type
+`application/zip`. Paths inside the archive are paths in the draft; the archive's root
+is the draft's root. Best for many files gathered at once.
 
 Rules for both:
 
@@ -63,8 +54,8 @@ Rules for both:
 - Paths are case-sensitive and relative to the draft root, with no leading `/` or
   `./`: a picture in the draft's images folder is `images/<name>`.
 - No two files with the same path in one send — the whole send is refused.
-- Leave out build output folders, version-control folders and secrets (`.env`, keys).
-  They are dropped anyway and named in one summary line.
+- Leave out build output folders, version-control folders and secrets such as
+  environment files and keys. They are dropped anyway and named in one summary line.
 - No symbolic links inside the archive: they are refused as unsafe paths.
 - Only form parts and zip archives are read; tar, gzip and 7z are not.
 

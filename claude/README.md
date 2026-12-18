@@ -41,17 +41,10 @@ files, versions, comments, publishing, sharing, lead forms and domains.
 
 ## Install
 
-In Claude Code:
-
-```
-/plugin marketplace add birtadev/plugins
-/plugin install birta@birta
-```
-
-Claude Code asks you to sign in to Birta in the browser when it first connects to the
-server. If it does not, run `/mcp`, choose `plugin:birta:birta` and authenticate.
-
-You can also run a skill directly, for example `/birta:birta-design`.
+Install Birta from the plugin directory in Claude Code. When the plugin first connects,
+Claude Code opens Birta in the browser so you can sign in. If it does not, reconnect the
+Birta server from the list of MCP servers in Claude Code. To install the plugin from GitHub
+instead, see [the repository README](https://github.com/birtadev/plugins#claude-code-from-this-repository).
 
 ## Skills
 

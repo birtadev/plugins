@@ -57,7 +57,7 @@ files, versions, comments, publishing, sharing, lead forms and domains.
 
 ## Install
 
-Each agent has its own folder with the plugin and the steps to install it:
+Each agent has its own folder with the plugin and how to install it:
 
 - [Claude Code](claude/)
 - [Codex and ChatGPT](codex/)
@@ -66,6 +66,19 @@ Each agent has its own folder with the plugin and the steps to install it:
 - [Other agents](other/)
 
 More agents are coming.
+
+### Claude Code from this repository
+
+Claude Code also installs the plugin straight from this repository:
+
+```
+/plugin marketplace add birtadev/plugins
+/plugin install birta@birta
+```
+
+Claude Code asks you to sign in to Birta in the browser when it first connects to the
+server. If it does not, run `/mcp`, choose `plugin:birta:birta` and authenticate.
+You can also run a skill directly, for example `/birta:birta-design`.
 
 ## Skills
 
