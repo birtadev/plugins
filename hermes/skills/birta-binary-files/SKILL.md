@@ -44,8 +44,8 @@ draft. Best for one to a few files:
 
 ```bash
 curl -sS -X POST "$UPLOAD_URL" \
-  -F "file=@./out/logo.png;filename=images/logo.png" \
-  -F "file=@./out/hero.webp;filename=images/hero.webp"
+  -F "file=@<local file>;filename=<path in the draft>" \
+  -F "file=@<another local file>;filename=<its path in the draft>"
 ```
 
 **A zip** — paths inside the archive are paths in the draft; the archive's root is
@@ -60,8 +60,8 @@ Rules for both:
 
 - Send only the files that change. A send adds and replaces; it never deletes. Files
   of the draft that are not in the send stay as they are.
-- Paths are case-sensitive and relative to the draft root: `images/logo.png`, not
-  `/images/logo.png` or `./images/logo.png`.
+- Paths are case-sensitive and relative to the draft root, with no leading `/` or
+  `./`: a picture in the draft's images folder is `images/<name>`.
 - No two files with the same path in one send — the whole send is refused.
 - Leave out build output folders, version-control folders and secrets (`.env`, keys).
   They are dropped anyway and named in one summary line.
